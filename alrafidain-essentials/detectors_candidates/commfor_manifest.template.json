@@ -1,0 +1,35 @@
+{
+ "candidate": "Community Forensics ViT-S/16 @384 (official, OwensLab)",
+ "files": [
+  {
+   "path": "model.safetensors",
+   "role": "weights",
+   "sha256": null,
+   "source_url": "https://huggingface.co/OwensLab/commfor-model-384 (official; hash must be copied from the repo's file page)"
+  },
+  {
+   "path": "config.json",
+   "role": "config",
+   "sha256": null,
+   "source_url": "https://huggingface.co/OwensLab/commfor-model-384/blob/main/config.json (116 bytes: input_size 384, model_size small, patch_size 16)"
+  },
+  {
+   "path": "README_OwensLab_commfor-model-384.md",
+   "role": "config",
+   "sha256": null,
+   "source_url": "HF metadata says license: mit; a LICENSE text from github.com/JeongsooP/Community-Forensics is also needed"
+  },
+  {
+   "path": "Community-Forensics_at_pinned_commit.zip",
+   "role": "code",
+   "sha256": null,
+   "source_url": "https://github.com/JeongsooP/Community-Forensics at one pinned commit (model definition + preprocessing); needed to build the architecture for ONNX export or to reimplement it"
+  },
+  {
+   "path": "LICENSE_Community-Forensics.txt",
+   "role": "license",
+   "sha256": null,
+   "source_url": "LICENSE file from github.com/JeongsooP/Community-Forensics at the pinned commit"
+  }
+ ]
+}

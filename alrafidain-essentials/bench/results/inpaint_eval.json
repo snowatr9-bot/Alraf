@@ -1,0 +1,344 @@
+{
+ "n_scenes": 18,
+ "engines": {
+  "ela": {
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 2,
+    "fn": 34,
+    "fp": 1,
+    "tn": 17,
+    "recall": 0.05555555555555555,
+    "recall_ci95": [
+     0.015,
+     0.181
+    ],
+    "fpr": 0.05555555555555555,
+    "fpr_ci95": [
+     0.01,
+     0.258
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.05555555555555555,
+     "ns": 0.05555555555555555
+    }
+   }
+  },
+  "noise_residual": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 25,
+    "fn": 11,
+    "fp": 3,
+    "tn": 15,
+    "recall": 0.6944444444444444,
+    "recall_ci95": [
+     0.531,
+     0.82
+    ],
+    "fpr": 0.16666666666666666,
+    "fpr_ci95": [
+     0.058,
+     0.392
+    ],
+    "localised_hits": 20,
+    "recall_by_method": {
+     "telea": 0.6666666666666666,
+     "ns": 0.7222222222222222
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 10,
+    "fn": 26,
+    "fp": 3,
+    "tn": 15,
+    "recall": 0.2777777777777778,
+    "recall_ci95": [
+     0.158,
+     0.44
+    ],
+    "fpr": 0.16666666666666666,
+    "fpr_ci95": [
+     0.058,
+     0.392
+    ],
+    "localised_hits": 4,
+    "recall_by_method": {
+     "telea": 0.3333333333333333,
+     "ns": 0.2222222222222222
+    }
+   }
+  },
+  "pixel_stats": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 19,
+    "fn": 17,
+    "fp": 6,
+    "tn": 12,
+    "recall": 0.5277777777777778,
+    "recall_ci95": [
+     0.37,
+     0.68
+    ],
+    "fpr": 0.3333333333333333,
+    "fpr_ci95": [
+     0.163,
+     0.563
+    ],
+    "localised_hits": 9,
+    "recall_by_method": {
+     "telea": 0.5,
+     "ns": 0.5555555555555556
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 19,
+    "fn": 17,
+    "fp": 6,
+    "tn": 12,
+    "recall": 0.5277777777777778,
+    "recall_ci95": [
+     0.37,
+     0.68
+    ],
+    "fpr": 0.3333333333333333,
+    "fpr_ci95": [
+     0.163,
+     0.563
+    ],
+    "localised_hits": 9,
+    "recall_by_method": {
+     "telea": 0.5,
+     "ns": 0.5555555555555556
+    }
+   }
+  },
+  "splicing": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 14,
+    "fn": 22,
+    "fp": 5,
+    "tn": 13,
+    "recall": 0.3888888888888889,
+    "recall_ci95": [
+     0.248,
+     0.551
+    ],
+    "fpr": 0.2777777777777778,
+    "fpr_ci95": [
+     0.125,
+     0.509
+    ],
+    "localised_hits": 6,
+    "recall_by_method": {
+     "telea": 0.3888888888888889,
+     "ns": 0.3888888888888889
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 12,
+    "fn": 24,
+    "fp": 5,
+    "tn": 13,
+    "recall": 0.3333333333333333,
+    "recall_ci95": [
+     0.202,
+     0.497
+    ],
+    "fpr": 0.2777777777777778,
+    "fpr_ci95": [
+     0.125,
+     0.509
+    ],
+    "localised_hits": 2,
+    "recall_by_method": {
+     "telea": 0.3333333333333333,
+     "ns": 0.3333333333333333
+    }
+   }
+  },
+  "copy_move": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 6,
+    "fn": 30,
+    "fp": 3,
+    "tn": 15,
+    "recall": 0.16666666666666666,
+    "recall_ci95": [
+     0.079,
+     0.319
+    ],
+    "fpr": 0.16666666666666666,
+    "fpr_ci95": [
+     0.058,
+     0.392
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.16666666666666666,
+     "ns": 0.16666666666666666
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 4,
+    "fn": 32,
+    "fp": 2,
+    "tn": 16,
+    "recall": 0.1111111111111111,
+    "recall_ci95": [
+     0.044,
+     0.253
+    ],
+    "fpr": 0.1111111111111111,
+    "fpr_ci95": [
+     0.031,
+     0.328
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.1111111111111111,
+     "ns": 0.1111111111111111
+    }
+   }
+  },
+  "resampling": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 0,
+    "fn": 36,
+    "fp": 0,
+    "tn": 18,
+    "recall": 0.0,
+    "recall_ci95": [
+     0,
+     0.096
+    ],
+    "fpr": 0.0,
+    "fpr_ci95": [
+     0,
+     0.176
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.0,
+     "ns": 0.0
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 0,
+    "fn": 36,
+    "fp": 0,
+    "tn": 18,
+    "recall": 0.0,
+    "recall_ci95": [
+     0,
+     0.096
+    ],
+    "fpr": 0.0,
+    "fpr_ci95": [
+     0,
+     0.176
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.0,
+     "ns": 0.0
+    }
+   }
+  },
+  "cfa": {
+   "png": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 0,
+    "fn": 36,
+    "fp": 0,
+    "tn": 18,
+    "recall": 0.0,
+    "recall_ci95": [
+     0,
+     0.096
+    ],
+    "fpr": 0.0,
+    "fpr_ci95": [
+     0,
+     0.176
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.0,
+     "ns": 0.0
+    }
+   },
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 0,
+    "fn": 36,
+    "fp": 0,
+    "tn": 18,
+    "recall": 0.0,
+    "recall_ci95": [
+     0,
+     0.096
+    ],
+    "fpr": 0.0,
+    "fpr_ci95": [
+     0,
+     0.176
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.0,
+     "ns": 0.0
+    }
+   }
+  },
+  "double_jpeg": {
+   "jpg": {
+    "n_pos": 36,
+    "n_neg": 18,
+    "tp": 0,
+    "fn": 36,
+    "fp": 0,
+    "tn": 18,
+    "recall": 0.0,
+    "recall_ci95": [
+     0,
+     0.096
+    ],
+    "fpr": 0.0,
+    "fpr_ci95": [
+     0,
+     0.176
+    ],
+    "localised_hits": 0,
+    "recall_by_method": {
+     "telea": 0.0,
+     "ns": 0.0
+    }
+   }
+  }
+ },
+ "scope_note": "OpenCV Telea/NS inpainting only. Content-aware fill and generative removal NOT tested."
+}

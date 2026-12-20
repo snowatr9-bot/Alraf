@@ -1,0 +1,14 @@
+# Untested in the development session. Bind to localhost; put a TLS reverse proxy in front for any remote use.
+services:
+  snowfx:
+    build: { context: .., dockerfile: docker/Dockerfile }
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["snowfx-data:/data"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 4g
+    restart: unless-stopped
+volumes:
+  snowfx-data:

@@ -1,0 +1,50 @@
+{
+ "full": {
+  "threshold": 0.443,
+  "auc": 0.919,
+  "tp": 281,
+  "fn": 38,
+  "fp": 48,
+  "tn": 219,
+  "recall": 0.881,
+  "recall_ci95": [
+   0.841,
+   0.912
+  ],
+  "fpr": 0.18,
+  "fpr_ci95": [
+   0.138,
+   0.23
+  ],
+  "precision": 0.854,
+  "recall_by_kind": {
+   "copy_move": 0.915,
+   "splice": 0.838
+  },
+  "tpr_at_fpr5": 0.624
+ },
+ "content": {
+  "threshold": 0.532,
+  "auc": 0.767,
+  "tp": 192,
+  "fn": 127,
+  "fp": 44,
+  "tn": 223,
+  "recall": 0.602,
+  "recall_ci95": [
+   0.547,
+   0.654
+  ],
+  "fpr": 0.165,
+  "fpr_ci95": [
+   0.125,
+   0.214
+  ],
+  "precision": 0.814,
+  "recall_by_kind": {
+   "copy_move": 0.797,
+   "splice": 0.359
+  },
+  "tpr_at_fpr5": 0.436
+ }
+}

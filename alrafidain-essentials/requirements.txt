@@ -1,0 +1,13 @@
+# Runtime - pinned exactly EXCEPT pydantic (range, to be pinned once installed and tested).
+numpy==2.5.3
+scipy==1.18.1
+pydantic>=2.6,<3   # was missing from this file although snowfx.core.models imports it; pin exactly once installed
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+scikit-image==0.26.0
+starlette==1.7.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+reportlab==5.0.1
+scikit-learn==1.9.1   # fusion engine (Pass 5); model pickles are SHA-256 checked before loading
+joblib==1.6.0

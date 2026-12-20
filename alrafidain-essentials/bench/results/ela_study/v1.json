@@ -1,0 +1,2448 @@
+{
+ "engine": "v1",
+ "engine_version": "1.0.0",
+ "sets": {
+  "dev": {
+   "summary": {
+    "n": 52,
+    "tp": 21,
+    "fp": 11,
+    "tn": 17,
+    "fn": 3,
+    "precision": 0.65625,
+    "recall": 0.875,
+    "f1": 0.75,
+    "fpr": 0.39285714285714285,
+    "fnr": 0.125,
+    "recall_ci95": [
+     0.69,
+     0.957
+    ],
+    "fpr_ci95": [
+     0.236,
+     0.576
+    ],
+    "inconclusive": 5,
+    "inconclusive_on_positives": 0,
+    "mean_iou_on_detected_positives": 0.590381458302153,
+    "by_group": {
+     "positive": {
+      "n": 24,
+      "flagged": 21,
+      "inconclusive": 0
+     },
+     "clean": {
+      "n": 4,
+      "flagged": 1,
+      "inconclusive": 1
+     },
+     "benign-resave": {
+      "n": 8,
+      "flagged": 2,
+      "inconclusive": 0
+     },
+     "benign-resize": {
+      "n": 4,
+      "flagged": 4,
+      "inconclusive": 0
+     },
+     "non-jpeg": {
+      "n": 4,
+      "flagged": 0,
+      "inconclusive": 4
+     },
+     "noisy": {
+      "n": 4,
+      "flagged": 4,
+      "inconclusive": 0
+     },
+     "saturated": {
+      "n": 4,
+      "flagged": 0,
+      "inconclusive": 0
+     }
+    },
+    "mean_seconds": 0.12217307692307691
+   },
+   "rows": [
+    {
+     "file": "dev_pos0.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q85",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.134,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_neg0.jpg",
+     "label": 0,
+     "kind": "single-save-q75",
+     "group": "clean",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.098,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos1.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.133,
+     "iou": 0.8503401360544217,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg1.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.121,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos2.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.112,
+     "iou": 0.7746516975517381,
+     "n_regions": 2
+    },
+    {
+     "file": "dev_neg2.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.103,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "dev_pos3.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.101,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg3.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.082,
+     "iou": null,
+     "n_regions": 5
+    },
+    {
+     "file": "dev_png3.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.022,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos4.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.098,
+     "iou": 0.020990764063811923,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg4.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.231,
+     "iou": null,
+     "n_regions": 10
+    },
+    {
+     "file": "dev_pos5.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.099,
+     "iou": 0.0,
+     "n_regions": 3
+    },
+    {
+     "file": "dev_neg5.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.201,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos6.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.105,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg6.jpg",
+     "label": 0,
+     "kind": "single-save-q85",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.106,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos7.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.118,
+     "iou": 0.1581769436997319,
+     "n_regions": 3
+    },
+    {
+     "file": "dev_neg7.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.125,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos8.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.116,
+     "iou": 1.0,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg8.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.102,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "dev_pos9.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.123,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg9.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.094,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_png9.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.025,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos10.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.138,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg10.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.255,
+     "iou": null,
+     "n_regions": 11
+    },
+    {
+     "file": "dev_pos11.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.139,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg11.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.17,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos12.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.098,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg12.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.125,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "dev_pos13.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.098,
+     "iou": 0.8013245033112583,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg13.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos14.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.103,
+     "iou": 0.8876404494382022,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg14.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.101,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos15.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.099,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg15.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.095,
+     "iou": null,
+     "n_regions": 6
+    },
+    {
+     "file": "dev_png15.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.023,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos16.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.113,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "dev_neg16.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.256,
+     "iou": null,
+     "n_regions": 10
+    },
+    {
+     "file": "dev_pos17.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.102,
+     "iou": 0.17183098591549295,
+     "n_regions": 2
+    },
+    {
+     "file": "dev_neg17.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.171,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos18.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q90",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.105,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_neg18.jpg",
+     "label": 0,
+     "kind": "single-save-q95",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.178,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos19.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q90",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.137,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_neg19.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.135,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos20.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.134,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg20.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.104,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos21.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.124,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg21.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.087,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "dev_png21.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.025,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "dev_pos22.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.128,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg22.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.24,
+     "iou": null,
+     "n_regions": 10
+    },
+    {
+     "file": "dev_pos23.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.131,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "dev_neg23.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.175,
+     "iou": null,
+     "n_regions": 0
+    }
+   ]
+  },
+  "blind": {
+   "summary": {
+    "n": 78,
+    "tp": 32,
+    "fp": 17,
+    "tn": 25,
+    "fn": 4,
+    "precision": 0.6530612244897959,
+    "recall": 0.8888888888888888,
+    "f1": 0.7529411764705882,
+    "fpr": 0.40476190476190477,
+    "fnr": 0.1111111111111111,
+    "recall_ci95": [
+     0.747,
+     0.956
+    ],
+    "fpr_ci95": [
+     0.27,
+     0.555
+    ],
+    "inconclusive": 8,
+    "inconclusive_on_positives": 0,
+    "mean_iou_on_detected_positives": 0.5601757879330742,
+    "by_group": {
+     "positive": {
+      "n": 36,
+      "flagged": 32,
+      "inconclusive": 0
+     },
+     "clean": {
+      "n": 6,
+      "flagged": 1,
+      "inconclusive": 2
+     },
+     "benign-resave": {
+      "n": 12,
+      "flagged": 5,
+      "inconclusive": 0
+     },
+     "benign-resize": {
+      "n": 6,
+      "flagged": 5,
+      "inconclusive": 0
+     },
+     "non-jpeg": {
+      "n": 6,
+      "flagged": 0,
+      "inconclusive": 6
+     },
+     "noisy": {
+      "n": 6,
+      "flagged": 6,
+      "inconclusive": 0
+     },
+     "saturated": {
+      "n": 6,
+      "flagged": 0,
+      "inconclusive": 0
+     }
+    },
+    "mean_seconds": 0.13746153846153847
+   },
+   "rows": [
+    {
+     "file": "blind_pos0.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q85",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.134,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_neg0.jpg",
+     "label": 0,
+     "kind": "single-save-q75",
+     "group": "clean",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.133,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos1.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.146,
+     "iou": 0.8503401360544217,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg1.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.176,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos2.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.152,
+     "iou": 0.8330946491342273,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg2.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.153,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_pos3.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.151,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg3.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.125,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_png3.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.03,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos4.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.151,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg4.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.361,
+     "iou": null,
+     "n_regions": 9
+    },
+    {
+     "file": "blind_pos5.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.157,
+     "iou": 0.0016769144773616546,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg5.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.254,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos6.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.157,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg6.jpg",
+     "label": 0,
+     "kind": "single-save-q85",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.156,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos7.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.163,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg7.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.175,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos8.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.178,
+     "iou": 1.0,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg8.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.151,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos9.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.183,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg9.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.127,
+     "iou": null,
+     "n_regions": 5
+    },
+    {
+     "file": "blind_png9.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.031,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos10.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.189,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg10.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.36,
+     "iou": null,
+     "n_regions": 7
+    },
+    {
+     "file": "blind_pos11.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.198,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg11.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.194,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos12.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.086,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg12.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.111,
+     "iou": null,
+     "n_regions": 4
+    },
+    {
+     "file": "blind_pos13.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.092,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg13.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.111,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos14.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.096,
+     "iou": 0.784370278807856,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg14.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.096,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "blind_pos15.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.103,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg15.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.08,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_png15.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.021,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos16.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q90",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.126,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_neg16.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.29,
+     "iou": null,
+     "n_regions": 7
+    },
+    {
+     "file": "blind_pos17.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.107,
+     "iou": 0.3002481389578164,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg17.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.188,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos18.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q90",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.117,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_neg18.jpg",
+     "label": 0,
+     "kind": "single-save-q95",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.192,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos19.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.112,
+     "iou": 0.11200744647843625,
+     "n_regions": 4
+    },
+    {
+     "file": "blind_neg19.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos20.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.135,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg20.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.111,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_pos21.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.182,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg21.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.127,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_png21.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.03,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos22.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.192,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg22.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.24,
+     "iou": null,
+     "n_regions": 9
+    },
+    {
+     "file": "blind_pos23.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.129,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg23.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.165,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos24.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q85",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.092,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_neg24.jpg",
+     "label": 0,
+     "kind": "single-save-q75",
+     "group": "clean",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.094,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos25.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.102,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg25.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.123,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos26.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.117,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg26.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.104,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_pos27.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q85",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.101,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg27.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.088,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_png27.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.024,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos28.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.1,
+     "iou": 0.0,
+     "n_regions": 3
+    },
+    {
+     "file": "blind_neg28.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.247,
+     "iou": null,
+     "n_regions": 9
+    },
+    {
+     "file": "blind_pos29.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.105,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg29.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.169,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos30.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.104,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg30.jpg",
+     "label": 0,
+     "kind": "single-save-q85",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.1,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos31.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q90",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.106,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "blind_neg31.jpg",
+     "label": 0,
+     "kind": "resave-same-q90",
+     "group": "benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.113,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos32.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q60-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.112,
+     "iou": 0.8181818181818182,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg32.jpg",
+     "label": 0,
+     "kind": "resave-same-q75",
+     "group": "benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.097,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "blind_pos33.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q70-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.114,
+     "iou": 0.7346938775510204,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg33.jpg",
+     "label": 0,
+     "kind": "resize0.8-then-save-q90",
+     "group": "benign-resize",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.08,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_png33.png",
+     "label": 0,
+     "kind": "lossless-png-input",
+     "group": "non-jpeg",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.021,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "blind_pos34.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q75-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.12,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg34.jpg",
+     "label": 0,
+     "kind": "noisy-sigma8-save-q90",
+     "group": "noisy",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.242,
+     "iou": null,
+     "n_regions": 8
+    },
+    {
+     "file": "blind_pos35.jpg",
+     "label": 1,
+     "kind": "paste-uncompressed-into-q80-base-final-q95",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.144,
+     "iou": 0.8264462809917356,
+     "n_regions": 1
+    },
+    {
+     "file": "blind_neg35.jpg",
+     "label": 0,
+     "kind": "high-contrast-saturated-q90",
+     "group": "saturated",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.164,
+     "iou": null,
+     "n_regions": 0
+    }
+   ]
+  },
+  "real": {
+   "summary": {
+    "n": 48,
+    "tp": 12,
+    "fp": 15,
+    "tn": 17,
+    "fn": 4,
+    "precision": 0.4444444444444444,
+    "recall": 0.75,
+    "f1": 0.5581395348837209,
+    "fpr": 0.46875,
+    "fnr": 0.25,
+    "recall_ci95": [
+     0.505,
+     0.898
+    ],
+    "fpr_ci95": [
+     0.309,
+     0.636
+    ],
+    "inconclusive": 6,
+    "inconclusive_on_positives": 0,
+    "mean_iou_on_detected_positives": 0.3754369638846758,
+    "by_group": {
+     "real-clean:lossless-origin": {
+      "n": 18,
+      "flagged": 7,
+      "inconclusive": 5
+     },
+     "real-benign-resave": {
+      "n": 8,
+      "flagged": 4,
+      "inconclusive": 0
+     },
+     "real-clean:jpeg-origin": {
+      "n": 6,
+      "flagged": 4,
+      "inconclusive": 1
+     },
+     "real-positive": {
+      "n": 16,
+      "flagged": 12,
+      "inconclusive": 0
+     }
+    },
+    "mean_seconds": 0.2109791666666667
+   },
+   "rows": [
+    {
+     "file": "real_neg_astronaut_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_astronaut_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.165,
+     "iou": null,
+     "n_regions": 10
+    },
+    {
+     "file": "real_neg_astronaut_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.259,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "real_neg_astronaut_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.172,
+     "iou": null,
+     "n_regions": 9
+    },
+    {
+     "file": "real_neg_chelsea_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.063,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_chelsea_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.094,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_chelsea_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.13,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_chelsea_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.09,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_china_sklearn_jpeg_origin_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:jpeg-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.178,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_china_sklearn_jpeg_origin_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:jpeg-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.229,
+     "iou": null,
+     "n_regions": 11
+    },
+    {
+     "file": "real_neg_china_sklearn_jpeg_origin_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:jpeg-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.324,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_china_sklearn_jpeg_origin_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.23,
+     "iou": null,
+     "n_regions": 7
+    },
+    {
+     "file": "real_neg_coffee_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.121,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_coffee_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.184,
+     "iou": null,
+     "n_regions": 7
+    },
+    {
+     "file": "real_neg_coffee_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.275,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_coffee_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.192,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "real_neg_flower_sklearn_jpeg_origin_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:jpeg-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.156,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "real_neg_flower_sklearn_jpeg_origin_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:jpeg-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.209,
+     "iou": null,
+     "n_regions": 12
+    },
+    {
+     "file": "real_neg_flower_sklearn_jpeg_origin_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:jpeg-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.342,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "real_neg_flower_sklearn_jpeg_origin_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.214,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "real_neg_hubble_crop_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.247,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_hubble_crop_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.424,
+     "iou": null,
+     "n_regions": 4
+    },
+    {
+     "file": "real_neg_hubble_crop_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.655,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_hubble_crop_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.428,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_immunohistochemistry_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "inconclusive",
+     "pred": 0,
+     "seconds": 0.208,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_immunohistochemistry_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.308,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_immunohistochemistry_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.435,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_immunohistochemistry_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.321,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_neg_rocket_q75.jpg",
+     "label": 0,
+     "kind": "real-single-save-q75",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.153,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "real_neg_rocket_q90.jpg",
+     "label": 0,
+     "kind": "real-single-save-q90",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.237,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "real_neg_rocket_q95.jpg",
+     "label": 0,
+     "kind": "real-single-save-q95",
+     "group": "real-clean:lossless-origin",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.262,
+     "iou": null,
+     "n_regions": 5
+    },
+    {
+     "file": "real_neg_rocket_resave90.jpg",
+     "label": 0,
+     "kind": "real-resave-same-q90",
+     "group": "real-benign-resave",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.153,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_pos_astronaut_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.152,
+     "iou": 0.0030474531998258597,
+     "n_regions": 12
+    },
+    {
+     "file": "real_pos_astronaut_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.198,
+     "iou": 0.8758620689655172,
+     "n_regions": 1
+    },
+    {
+     "file": "real_pos_chelsea_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.058,
+     "iou": 0.5120835239798677,
+     "n_regions": 2
+    },
+    {
+     "file": "real_pos_chelsea_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.075,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_pos_china_sklearn_jpeg_origin_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.166,
+     "iou": 0.055756117127958284,
+     "n_regions": 5
+    },
+    {
+     "file": "real_pos_china_sklearn_jpeg_origin_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.282,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_pos_coffee_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.15,
+     "iou": 0.05191108551429299,
+     "n_regions": 9
+    },
+    {
+     "file": "real_pos_coffee_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.183,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_pos_flower_sklearn_jpeg_origin_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.104,
+     "iou": 0.21212121212121213,
+     "n_regions": 2
+    },
+    {
+     "file": "real_pos_flower_sklearn_jpeg_origin_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.139,
+     "iou": 0.3192982456140351,
+     "n_regions": 2
+    },
+    {
+     "file": "real_pos_hubble_crop_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.17,
+     "iou": 0.484340097904092,
+     "n_regions": 3
+    },
+    {
+     "file": "real_pos_hubble_crop_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.219,
+     "iou": 0.6821192052980133,
+     "n_regions": 2
+    },
+    {
+     "file": "real_pos_immunohistochemistry_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.165,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "real_pos_immunohistochemistry_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.21,
+     "iou": 0.7901234567901234,
+     "n_regions": 1
+    },
+    {
+     "file": "real_pos_rocket_b65_f90.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q65-base-final-q90",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.123,
+     "iou": 0.42418581986518317,
+     "n_regions": 3
+    },
+    {
+     "file": "real_pos_rocket_b75_f95.jpg",
+     "label": 1,
+     "kind": "real-splice-into-q75-base-final-q95",
+     "group": "real-positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.16,
+     "iou": 0.0943952802359882,
+     "n_regions": 4
+    }
+   ]
+  },
+  "base": {
+   "summary": {
+    "n": 24,
+    "tp": 9,
+    "fp": 10,
+    "tn": 2,
+    "fn": 3,
+    "precision": 0.47368421052631576,
+    "recall": 0.75,
+    "f1": 0.5806451612903226,
+    "fpr": 0.8333333333333334,
+    "fnr": 0.25,
+    "recall_ci95": [
+     0.468,
+     0.911
+    ],
+    "fpr_ci95": [
+     0.552,
+     0.953
+    ],
+    "inconclusive": 0,
+    "inconclusive_on_positives": 0,
+    "mean_iou_on_detected_positives": 0.0416440161436455,
+    "by_group": {
+     "clean": {
+      "n": 12,
+      "flagged": 10,
+      "inconclusive": 0
+     },
+     "positive": {
+      "n": 12,
+      "flagged": 9,
+      "inconclusive": 0
+     }
+    },
+    "mean_seconds": 0.11612499999999999
+   },
+   "rows": [
+    {
+     "file": "neg0.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "pos0.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.101,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "neg1.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.117,
+     "iou": null,
+     "n_regions": 1
+    },
+    {
+     "file": "pos1.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.101,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "neg2.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.114,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "pos2.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.101,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "neg3.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.116,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "pos3.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.102,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "neg4.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "pos4.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.106,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "neg5.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.117,
+     "iou": null,
+     "n_regions": 2
+    },
+    {
+     "file": "pos5.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.103,
+     "iou": 0.0,
+     "n_regions": 2
+    },
+    {
+     "file": "neg6.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "no_anomaly",
+     "pred": 0,
+     "seconds": 0.115,
+     "iou": null,
+     "n_regions": 0
+    },
+    {
+     "file": "pos6.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.099,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "neg7.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.113,
+     "iou": null,
+     "n_regions": 4
+    },
+    {
+     "file": "pos7.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.102,
+     "iou": 0.15789473684210525,
+     "n_regions": 2
+    },
+    {
+     "file": "neg8.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.117,
+     "iou": null,
+     "n_regions": 4
+    },
+    {
+     "file": "pos8.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.12,
+     "iou": 0.0,
+     "n_regions": 1
+    },
+    {
+     "file": "neg9.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.139,
+     "iou": null,
+     "n_regions": 3
+    },
+    {
+     "file": "pos9.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.118,
+     "iou": 0.21690140845070421,
+     "n_regions": 3
+    },
+    {
+     "file": "neg10.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.119,
+     "iou": null,
+     "n_regions": 5
+    },
+    {
+     "file": "pos10.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.11,
+     "iou": 0.0,
+     "n_regions": 3
+    },
+    {
+     "file": "neg11.jpg",
+     "label": 0,
+     "kind": "single-save-q90",
+     "group": "clean",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.172,
+     "iou": null,
+     "n_regions": 5
+    },
+    {
+     "file": "pos11.jpg",
+     "label": 1,
+     "kind": "q75-base-with-pasted-uncompressed-region",
+     "group": "positive",
+     "status": "anomaly",
+     "pred": 1,
+     "seconds": 0.155,
+     "iou": 0.0,
+     "n_regions": 1
+    }
+   ]
+  }
+ }
+}

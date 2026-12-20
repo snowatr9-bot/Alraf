@@ -1,0 +1,3536 @@
+{
+ "generated_utc": "2026-12-17T12:49:15+00:00",
+ "split": "heldout",
+ "limit": 0,
+ "engines": {
+  "copy_move": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 146,
+     "fp": 50,
+     "tn": 217,
+     "fn": 173,
+     "precision": 0.745,
+     "recall": 0.458,
+     "recall_ci95": [
+      0.404,
+      0.513
+     ],
+     "f1": 0.567,
+     "fpr": 0.187,
+     "fpr_ci95": [
+      0.145,
+      0.238
+     ],
+     "fnr": 0.542,
+     "undecided": 1,
+     "mean_iou_detected": 0.302,
+     "n_iou": 146,
+     "reliability": "measured",
+     "flag_rate_by_kind": {
+      "authentic": 0.187,
+      "copy_move": 0.672,
+      "splice": 0.19
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 146,
+       "fp": 50,
+       "tn": 217,
+       "fn": 173,
+       "precision": 0.745,
+       "recall": 0.458,
+       "recall_ci95": [
+        0.404,
+        0.513
+       ],
+       "f1": 0.567,
+       "fpr": 0.187,
+       "fpr_ci95": [
+        0.145,
+        0.238
+       ],
+       "fnr": 0.542,
+       "undecided": 1,
+       "mean_iou_detected": 0.302,
+       "n_iou": 146
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_ani_0005.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0071.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0014.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0016.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0017.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0020.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0022.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0023.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0027.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0029.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0039.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0041.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0047.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0069.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0070.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0073.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0075.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0082.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0085.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0088.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0094.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0028.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0035.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0052.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0059.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0068.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0083.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0010.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0056.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0022.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0033.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0034.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0049.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0053.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0067.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "splicing": {
+   "version": "1.0.1",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 126,
+     "fp": 132,
+     "tn": 135,
+     "fn": 193,
+     "precision": 0.488,
+     "recall": 0.395,
+     "recall_ci95": [
+      0.343,
+      0.45
+     ],
+     "f1": 0.437,
+     "fpr": 0.494,
+     "fpr_ci95": [
+      0.435,
+      0.554
+     ],
+     "fnr": 0.605,
+     "undecided": 0,
+     "mean_iou_detected": 0.076,
+     "n_iou": 126,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.494,
+      "copy_move": 0.26,
+      "splice": 0.563
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 126,
+       "fp": 132,
+       "tn": 135,
+       "fn": 193,
+       "precision": 0.488,
+       "recall": 0.395,
+       "recall_ci95": [
+        0.343,
+        0.45
+       ],
+       "f1": 0.437,
+       "fpr": 0.494,
+       "fpr_ci95": [
+        0.435,
+        0.554
+       ],
+       "fnr": 0.605,
+       "undecided": 0,
+       "mean_iou_detected": 0.076,
+       "n_iou": 126
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_ani_0005.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0011.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0019.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0048.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0064.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0071.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0077.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0079.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0080.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0085.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0095.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0009.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0014.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0016.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0017.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0021.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0022.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0023.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0027.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0029.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0038.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0039.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0040.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0041.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0047.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0049.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0054.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0059.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0066.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0069.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0070.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0073.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0082.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0084.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0085.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0088.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0089.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0091.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "resampling": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 1,
+     "fp": 1,
+     "tn": 266,
+     "fn": 318,
+     "precision": 0.5,
+     "recall": 0.003,
+     "recall_ci95": [
+      0.001,
+      0.018
+     ],
+     "f1": 0.006,
+     "fpr": 0.004,
+     "fpr_ci95": [
+      0.001,
+      0.021
+     ],
+     "fnr": 0.997,
+     "undecided": 0,
+     "mean_iou_detected": 0.0,
+     "n_iou": 1,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.004,
+      "copy_move": 0.006,
+      "splice": 0.0
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 1,
+       "fp": 1,
+       "tn": 266,
+       "fn": 318,
+       "precision": 0.5,
+       "recall": 0.003,
+       "recall_ci95": [
+        0.001,
+        0.018
+       ],
+       "f1": 0.006,
+       "fpr": 0.004,
+       "fpr_ci95": [
+        0.001,
+        0.021
+       ],
+       "fnr": 0.997,
+       "undecided": 0,
+       "mean_iou_detected": 0.0,
+       "n_iou": 1
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_txt_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0079_pla0079_0002.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0026_art0026_0091.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0058_art0058_0260.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_R_nat0007_nat0007_0096.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0032_ani0032_0198.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0042_ani0042_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0020_arc0020_0014.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0022_arc0022_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0039_arc0039_0017.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0055_arc0055_0020.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0099_arc0099_0202.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0007_art0007_0203.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0041_art0041_0204.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0083_cha0083_0025.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0085_cha0085_0026.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0011_nat0011_0206.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0033_nat0033_0033.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0041_nat0041_0208.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0075_nat0075_0211.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_pla0099_pla0099_0214.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0034_sec0034_0038.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0100_sec0100_0043.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_art0065_art0065_0217.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_sec0082_sec0082_0044.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "double_jpeg": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 79,
+     "fp": 23,
+     "tn": 244,
+     "fn": 240,
+     "precision": 0.775,
+     "recall": 0.248,
+     "recall_ci95": [
+      0.203,
+      0.298
+     ],
+     "f1": 0.375,
+     "fpr": 0.086,
+     "fpr_ci95": [
+      0.058,
+      0.126
+     ],
+     "fnr": 0.752,
+     "undecided": 0,
+     "mean_iou_detected": 0.0,
+     "n_iou": 79,
+     "reliability": "measured",
+     "flag_rate_by_kind": {
+      "authentic": 0.086,
+      "copy_move": 0.203,
+      "splice": 0.303
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 79,
+       "fp": 23,
+       "tn": 244,
+       "fn": 240,
+       "precision": 0.775,
+       "recall": 0.248,
+       "recall_ci95": [
+        0.203,
+        0.298
+       ],
+       "f1": 0.375,
+       "fpr": 0.086,
+       "fpr_ci95": [
+        0.058,
+        0.126
+       ],
+       "fnr": 0.752,
+       "undecided": 0,
+       "mean_iou_detected": 0.0,
+       "n_iou": 79
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_ani_0037.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0062.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0063.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0100.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0014.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0027.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0054.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0059.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0060.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0063.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0002.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0026.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0058.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0010.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0046.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0007.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0031.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0034.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0096.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_pla_0072.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_sec_0064.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_sec_0079.JPG",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0032_ani0032_0198.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0042_ani0042_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0020_arc0020_0014.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0022_arc0022_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "noise_residual": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 17,
+     "fp": 23,
+     "tn": 244,
+     "fn": 302,
+     "precision": 0.425,
+     "recall": 0.053,
+     "recall_ci95": [
+      0.034,
+      0.084
+     ],
+     "f1": 0.095,
+     "fpr": 0.086,
+     "fpr_ci95": [
+      0.058,
+      0.126
+     ],
+     "fnr": 0.947,
+     "undecided": 0,
+     "mean_iou_detected": 0.079,
+     "n_iou": 17,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.086,
+      "copy_move": 0.056,
+      "splice": 0.049
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 17,
+       "fp": 23,
+       "tn": 244,
+       "fn": 302,
+       "precision": 0.425,
+       "recall": 0.053,
+       "recall_ci95": [
+        0.034,
+        0.084
+       ],
+       "f1": 0.095,
+       "fpr": 0.086,
+       "fpr_ci95": [
+        0.058,
+        0.126
+       ],
+       "fnr": 0.947,
+       "undecided": 0,
+       "mean_iou_detected": 0.079,
+       "n_iou": 17
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_ani_0001.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0032.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0042.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0072.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0076.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0077.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0023.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0041.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0049.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0051.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0007.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_art_0059.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_cha_0029.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0008.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0061.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0064.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0087.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_nat_0095.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_pla_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_pla_0017.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_sec_0056.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_txt_0026.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_txt_0034.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0079_pla0079_0002.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0026_art0026_0091.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0058_art0058_0260.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_R_nat0007_nat0007_0096.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "pixel_stats": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 209,
+     "fp": 198,
+     "tn": 69,
+     "fn": 110,
+     "precision": 0.514,
+     "recall": 0.655,
+     "recall_ci95": [
+      0.601,
+      0.705
+     ],
+     "f1": 0.576,
+     "fpr": 0.742,
+     "fpr_ci95": [
+      0.686,
+      0.79
+     ],
+     "fnr": 0.345,
+     "undecided": 0,
+     "mean_iou_detected": 0.091,
+     "n_iou": 209,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.742,
+      "copy_move": 0.52,
+      "splice": 0.824
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 209,
+       "fp": 198,
+       "tn": 69,
+       "fn": 110,
+       "precision": 0.514,
+       "recall": 0.655,
+       "recall_ci95": [
+        0.601,
+        0.705
+       ],
+       "f1": 0.576,
+       "fpr": 0.742,
+       "fpr_ci95": [
+        0.686,
+        0.79
+       ],
+       "fnr": 0.345,
+       "undecided": 0,
+       "mean_iou_detected": 0.091,
+       "n_iou": 209
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Au/Au_ani_0001.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0005.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0011.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0019.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0028.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0032.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0036.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0037.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0042.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0048.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0062.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0063.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0064.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0065.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "Inconclusive",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0066.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0071.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0076.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0077.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0079.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0080.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0085.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0086.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_ani_0095.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0003.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0004.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0006.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0009.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0014.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0016.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0017.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0021.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0022.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0023.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0027.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0029.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0038.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0039.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0040.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0041.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Au/Au_arc_0047.jpg",
+       "label": 0,
+       "statuses": [
+        "Anomaly Detected",
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "cfa": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 0,
+     "fp": 0,
+     "tn": 267,
+     "fn": 319,
+     "precision": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.012
+     ],
+     "f1": 0.0,
+     "fpr": 0.0,
+     "fpr_ci95": [
+      0.0,
+      0.014
+     ],
+     "fnr": 1.0,
+     "undecided": 586,
+     "mean_iou_detected": null,
+     "n_iou": 0,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.0,
+      "copy_move": 0.0,
+      "splice": 0.0
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 0,
+       "fp": 0,
+       "tn": 267,
+       "fn": 319,
+       "precision": null,
+       "recall": 0.0,
+       "recall_ci95": [
+        0.0,
+        0.012
+       ],
+       "f1": 0.0,
+       "fpr": 0.0,
+       "fpr_ci95": [
+        0.0,
+        0.014
+       ],
+       "fnr": 1.0,
+       "undecided": 586,
+       "mean_iou_detected": null,
+       "n_iou": 0
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0079_pla0079_0002.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0026_art0026_0091.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0058_art0058_0260.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_R_nat0007_nat0007_0096.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0032_ani0032_0198.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0042_ani0042_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0020_arc0020_0014.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0022_arc0022_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0039_arc0039_0017.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0055_arc0055_0020.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0099_arc0099_0202.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0007_art0007_0203.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0041_art0041_0204.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0083_cha0083_0025.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0085_cha0085_0026.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0011_nat0011_0206.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0033_nat0033_0033.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0041_nat0041_0208.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0075_nat0075_0211.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_pla0099_pla0099_0214.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0034_sec0034_0038.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0100_sec0100_0043.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_art0065_art0065_0217.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_sec0082_sec0082_0044.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0010_txt0010_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "steganography": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 0,
+     "fp": 0,
+     "tn": 267,
+     "fn": 319,
+     "precision": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.012
+     ],
+     "f1": 0.0,
+     "fpr": 0.0,
+     "fpr_ci95": [
+      0.0,
+      0.014
+     ],
+     "fnr": 1.0,
+     "undecided": 0,
+     "mean_iou_detected": null,
+     "n_iou": 0,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.0,
+      "copy_move": 0.0,
+      "splice": 0.0
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 0,
+       "fp": 0,
+       "tn": 267,
+       "fn": 319,
+       "precision": null,
+       "recall": 0.0,
+       "recall_ci95": [
+        0.0,
+        0.012
+       ],
+       "f1": 0.0,
+       "fpr": 0.0,
+       "fpr_ci95": [
+        0.0,
+        0.014
+       ],
+       "fnr": 1.0,
+       "undecided": 0,
+       "mean_iou_detected": null,
+       "n_iou": 0
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0079_pla0079_0002.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0026_art0026_0091.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0058_art0058_0260.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_R_nat0007_nat0007_0096.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0032_ani0032_0198.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0042_ani0042_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0020_arc0020_0014.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0022_arc0022_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0039_arc0039_0017.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0055_arc0055_0020.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0099_arc0099_0202.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0007_art0007_0203.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0041_art0041_0204.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0083_cha0083_0025.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0085_cha0085_0026.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0011_nat0011_0206.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0033_nat0033_0033.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0041_nat0041_0208.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0075_nat0075_0211.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_pla0099_pla0099_0214.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0034_sec0034_0038.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0100_sec0100_0043.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_art0065_art0065_0217.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_sec0082_sec0082_0044.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0010_txt0010_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "file_structure": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 0,
+     "fp": 0,
+     "tn": 267,
+     "fn": 319,
+     "precision": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.012
+     ],
+     "f1": 0.0,
+     "fpr": 0.0,
+     "fpr_ci95": [
+      0.0,
+      0.014
+     ],
+     "fnr": 1.0,
+     "undecided": 0,
+     "mean_iou_detected": null,
+     "n_iou": 0,
+     "reliability": "experimental",
+     "flag_rate_by_kind": {
+      "authentic": 0.0,
+      "copy_move": 0.0,
+      "splice": 0.0
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 0,
+       "fp": 0,
+       "tn": 267,
+       "fn": 319,
+       "precision": null,
+       "recall": 0.0,
+       "recall_ci95": [
+        0.0,
+        0.012
+       ],
+       "f1": 0.0,
+       "fpr": 0.0,
+       "fpr_ci95": [
+        0.0,
+        0.014
+       ],
+       "fnr": 1.0,
+       "undecided": 0,
+       "mean_iou_detected": null,
+       "n_iou": 0
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_nat0078_nat0078_0004.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0060_pla0060_0192.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_A_pla0084_pla0084_0194.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CNN_R_sec0097_sec0097_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0023_pla0023_0229.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0034_pla0034_0230.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_CRN_A_pla0079_pla0079_0002.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_arc0054_arc0054_0089.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0026_art0026_0091.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_art0058_art0058_0260.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0024_nat0024_0095.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0061_nat0061_0262.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_nat0065_nat0065_0263.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_A_sec0005_sec0005_0264.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NND_R_nat0007_nat0007_0096.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0032_ani0032_0198.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0036_ani0036_0008.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0037_ani0037_0009.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_ani0042_ani0042_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0020_arc0020_0014.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0022_arc0022_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0039_arc0039_0017.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0055_arc0055_0020.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_arc0099_arc0099_0202.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0007_art0007_0203.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_art0041_art0041_0204.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0083_cha0083_0025.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_cha0085_cha0085_0026.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0011_nat0011_0206.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0033_nat0033_0033.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0041_nat0041_0208.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_nat0075_nat0075_0211.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_pla0099_pla0099_0214.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0034_sec0034_0038.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_A_sec0100_sec0100_0043.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_art0065_art0065_0217.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_sec0082_sec0082_0044.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0010_txt0010_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "No Anomaly Detected"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "metadata": {
+   "version": "1.0.0",
+   "datasets": {
+    "casia": {
+     "n": 586,
+     "tp": 205,
+     "fp": 0,
+     "tn": 267,
+     "fn": 114,
+     "precision": 1.0,
+     "recall": 0.643,
+     "recall_ci95": [
+      0.589,
+      0.693
+     ],
+     "f1": 0.782,
+     "fpr": 0.0,
+     "fpr_ci95": [
+      0.0,
+      0.014
+     ],
+     "fnr": 0.357,
+     "undecided": 375,
+     "mean_iou_detected": 0.0,
+     "n_iou": 205,
+     "reliability": "measured",
+     "flag_rate_by_kind": {
+      "authentic": 0.0,
+      "copy_move": 0.356,
+      "splice": 1.0
+     },
+     "by_format": {
+      ".jpg": {
+       "n": 586,
+       "tp": 205,
+       "fp": 0,
+       "tn": 267,
+       "fn": 114,
+       "precision": 1.0,
+       "recall": 0.643,
+       "recall_ci95": [
+        0.589,
+        0.693
+       ],
+       "f1": 0.782,
+       "fpr": 0.0,
+       "fpr_ci95": [
+        0.0,
+        0.014
+       ],
+       "fnr": 0.357,
+       "undecided": 375,
+       "mean_iou_detected": 0.0,
+       "n_iou": 205
+      }
+     },
+     "failures": [
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0010_txt0010_0010.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0011_txt0011_0011.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0012_txt0012_0012.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0015_txt0015_0015.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0016_txt0016_0016.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0019_txt0019_0019.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0024_txt0024_0024.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0025_txt0025_0025.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0026_txt0026_0026.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0027_txt0027_0027.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0032_txt0032_0032.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0033_txt0033_0033.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0034_txt0034_0034.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0041_txt0041_0041.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0043_txt0043_0043.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0044_txt0044_0044.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0046_txt0046_0046.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0048_txt0048_0048.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0051_txt0051_0051.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0060_txt0060_0060.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0061_txt0061_0061.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0062_txt0062_0062.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0065_txt0065_0065.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0067_txt0067_0067.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0071_txt0071_0071.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0072_txt0072_0072.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0073_txt0073_0073.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0074_txt0074_0074.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0077_txt0077_0077.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0078_txt0078_0078.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0082_txt0082_0082.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0085_txt0085_0085.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0094_txt0094_0094.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0097_txt0097_0097.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0098_txt0098_0098.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_C_txt0099_txt0099_0099.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_R_txt0006_txt0006_0006.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      },
+      {
+       "file": "casia/Tp/CM/Sp_S_NNN_R_txt0007_txt0007_0007.jpg",
+       "label": 1,
+       "statuses": [
+        "Inconclusive"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "prnu": {
+   "status": "not evaluated",
+   "reason": "needs >= 5 reference images from the same camera; these datasets are not organised that way"
+  }
+ }
+}

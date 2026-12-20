@@ -1,0 +1,41 @@
+{
+ "candidate": "RAIW source-classify (GitHub ViT-S/16 ONNX variant)",
+ "files": [
+  {
+   "path": "multi-provider-source-v11.npz",
+   "role": "weights",
+   "sha256": "ff53f60e648ec7501a53f32c4332ac8c1a4d4d2a55fa30fc9be6a9f4d4a31a8b",
+   "source_url": "README-claimed; HF/GitHub Releases URL to be confirmed by user"
+  },
+  {
+   "path": "LICENSE",
+   "role": "license",
+   "sha256": null,
+   "source_url": "https://github.com/wiltodelta/raiw-source-classify/blob/main/LICENSE"
+  },
+  {
+   "path": "pyproject.toml",
+   "role": "config",
+   "sha256": null,
+   "source_url": "https://github.com/wiltodelta/raiw-source-classify/blob/main/pyproject.toml"
+  },
+  {
+   "path": "infer.py",
+   "role": "code",
+   "sha256": null,
+   "source_url": "https://raw.githubusercontent.com/wiltodelta/raiw-source-classify/main/infer.py"
+  },
+  {
+   "path": "raiw_source_classify_at_pinned_commit.zip",
+   "role": "code",
+   "sha256": null,
+   "source_url": "ZIP of the repo at one pinned commit SHA (user to give SHA)"
+  },
+  {
+   "path": "UNKNOWN_raiw_onnx_file_name.onnx",
+   "role": "weights",
+   "sha256": null,
+   "source_url": "UNKNOWN: README says ONNX ViT-S/16@384 based on OwensLab/commfor-model-384; the file holding it is not named in what I could read"
+  }
+ ]
+}

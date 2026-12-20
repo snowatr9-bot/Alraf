@@ -1,0 +1,52 @@
+{
+ "n": 1135,
+ "n_features": 83,
+ "logreg": {
+  "auc": 0.936,
+  "tpr_at_fpr5": 0.749,
+  "tpr_at_fpr10": 0.889,
+  "threshold": 0.488,
+  "recall": 0.889,
+  "fpr": 0.098,
+  "recall_by_kind": {
+   "copy_move": 0.872,
+   "splice": 0.903
+  }
+ },
+ "gboost": {
+  "auc": 0.965,
+  "tpr_at_fpr5": 0.877,
+  "tpr_at_fpr10": 0.924,
+  "threshold": 0.458,
+  "recall": 0.917,
+  "fpr": 0.079,
+  "recall_by_kind": {
+   "copy_move": 0.918,
+   "splice": 0.916
+  }
+ },
+ "trivial_file_properties(size,dims,qtable)": {
+  "auc": 0.996,
+  "tpr_at_fpr5": 1.0,
+  "tpr_at_fpr10": 1.0,
+  "threshold": 0.673,
+  "recall": 1.0,
+  "fpr": 0.013
+ },
+ "engines_only_no_residual": {
+  "auc": 0.956,
+  "tpr_at_fpr5": 0.857,
+  "tpr_at_fpr10": 0.909,
+  "threshold": 0.592,
+  "recall": 0.87,
+  "fpr": 0.058
+ },
+ "residual_only": {
+  "auc": 0.579,
+  "tpr_at_fpr5": 0.088,
+  "tpr_at_fpr10": 0.125,
+  "threshold": 0.569,
+  "recall": 0.4,
+  "fpr": 0.278
+ }
+}

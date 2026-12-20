@@ -1,0 +1,42 @@
+{
+ "full": {
+  "threshold": 0.443,
+  "auc": 0.518,
+  "tp": 7,
+  "fn": 505,
+  "fp": 9,
+  "tn": 503,
+  "recall": 0.014,
+  "recall_ci95": [
+   0.007,
+   0.028
+  ],
+  "fpr": 0.018,
+  "fpr_ci95": [
+   0.009,
+   0.033
+  ],
+  "score_median_real": 0.125,
+  "score_median_fake": 0.133
+ },
+ "content": {
+  "threshold": 0.532,
+  "auc": 0.514,
+  "tp": 36,
+  "fn": 476,
+  "fp": 28,
+  "tn": 484,
+  "recall": 0.07,
+  "recall_ci95": [
+   0.051,
+   0.096
+  ],
+  "fpr": 0.055,
+  "fpr_ci95": [
+   0.038,
+   0.078
+  ],
+  "score_median_real": 0.327,
+  "score_median_fake": 0.35
+ }
+}
